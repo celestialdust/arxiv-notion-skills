@@ -47,3 +47,7 @@ excluded_keywords:
   - "review"
   - "3D"
   - "robotics"
+
+notion:
+  ai_agents_page_id: "17563468-b73b-80b2-8901-fdf200d04d84"
+  daily_papers_page_id: "31a63468-b73b-8110-923d-f4a7ec4a1090"
