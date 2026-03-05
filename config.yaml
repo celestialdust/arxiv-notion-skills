@@ -1,0 +1,49 @@
+research_domains:
+  "AI Agents":
+    keywords:
+      - "AI agent"
+      - "LLM agent"
+      - "multi-agent"
+      - "autonomous agent"
+      - "tool use"
+      - "function calling"
+      - "agentic"
+      - "MCP"
+      - "model context protocol"
+      - "agent framework"
+      - "agent orchestration"
+      - "ReAct"
+      - "chain-of-thought"
+      - "planning"
+      - "code agent"
+      - "coding agent"
+      - "computer use"
+      - "web agent"
+      - "browser agent"
+    arxiv_categories:
+      - "cs.AI"
+      - "cs.MA"
+    priority: 5
+  "Agent Security":
+    keywords:
+      - "agent security"
+      - "agent safety"
+      - "adversarial agent"
+      - "jailbreak"
+      - "prompt injection"
+      - "red teaming"
+      - "guardrails"
+      - "alignment"
+      - "sandboxing"
+      - "tool poisoning"
+      - "indirect prompt injection"
+    arxiv_categories:
+      - "cs.AI"
+      - "cs.CR"
+    priority: 5
+
+excluded_keywords:
+  - "survey"
+  - "review"
+  - "3D"
+  - "robotics"
