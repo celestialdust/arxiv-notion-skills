@@ -1,4 +1,4 @@
-from scripts.search_arxiv import (
+from search_arxiv import (
     calculate_date_windows,
     calculate_relevance_score,
     calculate_recency_score,

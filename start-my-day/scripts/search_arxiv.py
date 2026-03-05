@@ -75,8 +75,9 @@ WEIGHTS_HOT = {
     "quality": 0.10,
 }
 
-S2_RATE_LIMIT_WAIT = 30
-S2_CATEGORY_REQUEST_INTERVAL = 3
+S2_RATE_LIMIT_BASE_WAIT = 30
+S2_CATEGORY_REQUEST_INTERVAL = 10
+S2_MAX_RETRIES = 4
 
 
 def load_research_config(config_path: str) -> Dict:
@@ -181,7 +182,7 @@ def search_semantic_scholar_hot_papers(
     start_date: datetime,
     end_date: datetime,
     top_k: int = 20,
-    max_retries: int = 3,
+    max_retries: int = S2_MAX_RETRIES,
 ) -> List[Dict]:
     """Search Semantic Scholar for high-impact papers in the given time range."""
     date_range = f"{start_date.strftime('%Y-%m-%d')}:{end_date.strftime('%Y-%m-%d')}"
@@ -256,7 +257,7 @@ def search_semantic_scholar_hot_papers(
 
             if attempt < max_retries - 1:
                 if is_rate_limit:
-                    wait_time = S2_RATE_LIMIT_WAIT
+                    wait_time = S2_RATE_LIMIT_BASE_WAIT * (2**attempt)
                     logger.warning(
                         "[S2] Rate limit hit. Waiting %d seconds...", wait_time
                     )

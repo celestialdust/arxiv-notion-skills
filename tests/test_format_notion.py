@@ -1,4 +1,4 @@
-from scripts.format_notion import format_digest_page, format_detailed_page
+from format_notion import format_digest_page, format_detailed_page
 
 
 def test_format_digest_page():

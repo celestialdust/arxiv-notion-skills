@@ -1,12 +1,12 @@
 """Integration test: search papers, format output, verify Notion-ready content."""
 
 from datetime import datetime
-from scripts.search_arxiv import (
+from search_arxiv import (
     load_research_config,
     filter_and_score_papers,
 )
-from scripts.format_notion import format_digest_page, format_detailed_page
-from scripts.fetch_paper_images import build_ar5iv_url
+from format_notion import format_digest_page, format_detailed_page
+from fetch_paper_images import build_ar5iv_url
 
 
 def test_full_pipeline_with_mock_papers():

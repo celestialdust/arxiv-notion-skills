@@ -24,3 +24,9 @@ wheels/
 
 # Logs
 *.log
+
+# Project config with real Notion IDs
+config.yaml
+
+# Temporary outputs
+/tmp/arxiv_results.json

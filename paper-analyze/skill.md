@@ -37,7 +37,7 @@ Use WebFetch to read the ar5iv HTML version for full text:
 ```bash
 cd "$SKILL_DIR/.."
 uv run python -c "
-from scripts.fetch_paper_images import fetch_paper_images
+from extract_paper_images.scripts.fetch_paper_images import fetch_paper_images
 import json
 urls = fetch_paper_images('{ARXIV_ID}', max_images=5)
 print(json.dumps(urls))

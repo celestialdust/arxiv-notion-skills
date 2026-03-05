@@ -1,4 +1,4 @@
-from scripts.fetch_paper_images import extract_ar5iv_image_urls, build_ar5iv_url
+from fetch_paper_images import extract_ar5iv_image_urls, build_ar5iv_url
 
 
 def test_build_ar5iv_url():

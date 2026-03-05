@@ -24,7 +24,7 @@ Search arXiv and Semantic Scholar for papers on AI Agents and Agent Security, sc
 Run the search script:
 
 ```bash
-cd "$SKILL_DIR/.."
+cd "$SKILL_DIR"
 uv run python scripts/search_arxiv.py \
   --config config.yaml \
   --output /tmp/arxiv_results.json \
@@ -56,7 +56,8 @@ For each of the top 3 papers, fetch figure URLs from ar5iv:
 ```bash
 cd "$SKILL_DIR/.."
 uv run python -c "
-from scripts.fetch_paper_images import fetch_paper_images
+import sys; sys.path.insert(0, 'extract-paper-images/scripts')
+from fetch_paper_images import fetch_paper_images
 import json
 urls = fetch_paper_images('{ARXIV_ID}', max_images=3)
 print(json.dumps(urls))
@@ -90,7 +91,8 @@ Use `scripts/format_notion.py` to generate the content:
 ```bash
 cd "$SKILL_DIR/.."
 uv run python -c "
-from scripts.format_notion import format_digest_page
+import sys; sys.path.insert(0, 'paper-analyze/scripts')
+from format_notion import format_digest_page
 import json
 
 with open('/tmp/arxiv_results.json') as f:
@@ -120,7 +122,8 @@ For each of the top 3 papers, use `scripts/format_notion.py`:
 ```bash
 cd "$SKILL_DIR/.."
 uv run python -c "
-from scripts.format_notion import format_detailed_page
+import sys; sys.path.insert(0, 'paper-analyze/scripts')
+from format_notion import format_detailed_page
 import json
 # paper, analysis, and image_urls are provided
 content = format_detailed_page(paper, analysis, image_urls)
