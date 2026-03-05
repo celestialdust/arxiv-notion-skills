@@ -68,7 +68,7 @@ arxiv-notion-skills/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/xuejoey/arxiv-notion-skills.git
+git clone https://github.com/celestialdust/arxiv-notion-skills.git
 cd arxiv-notion-skills
 ```
 
